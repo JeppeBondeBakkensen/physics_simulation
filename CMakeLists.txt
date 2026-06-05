@@ -9,12 +9,7 @@ project(
 add_executable(physics src/main.cpp)
 
 target_compile_features(physics PRIVATE cxx_std_20)
-
-if(MSVC)
-  target_compile_options(physics PRIVATE /W4)
-else()
-  target_compile_options(physics PRIVATE -Wall -Wextra -Wpedantic)
-endif()
+target_compile_options(physics PRIVATE -Wall -Wextra -Wpedantic)
 
 find_package(raylib CONFIG QUIET)
 

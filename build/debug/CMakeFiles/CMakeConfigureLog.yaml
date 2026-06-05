@@ -20,12 +20,12 @@ events:
     names:
       - "uname"
     candidate_directories:
-      - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2/"
       - "/Users/jeppebondebakkensen/.cargo/bin/"
       - "/opt/homebrew/opt/dotnet/libexec/"
       - "/opt/homebrew/opt/rustup/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
+      - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin/"
       - "/usr/local/bin/"
       - "/System/Cryptexes/App/usr/bin/"
       - "/usr/bin/"
@@ -37,25 +37,28 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
       - "/pkg/env/global/bin/"
       - "/Library/TeX/texbin/"
-      - "/Users/jeppebondebakkensen/.vscode/extensions/openai.chatgpt-26.601.21317-darwin-arm64/bin/macos-aarch64/"
+      - "/Applications/Ghostty.app/Contents/MacOS/"
     searched_directories:
-      - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2/uname"
       - "/Users/jeppebondebakkensen/.cargo/bin/uname"
       - "/opt/homebrew/opt/dotnet/libexec/uname"
       - "/opt/homebrew/opt/rustup/bin/uname"
       - "/opt/homebrew/bin/uname"
       - "/opt/homebrew/sbin/uname"
+      - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin/uname"
       - "/usr/local/bin/uname"
       - "/System/Cryptexes/App/usr/bin/uname"
     found: "/usr/bin/uname"
     search_context:
       ENV{PATH}:
-        - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2"
         - "/Users/jeppebondebakkensen/.cargo/bin"
         - "/opt/homebrew/opt/dotnet/libexec"
         - "/opt/homebrew/opt/rustup/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
+        - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin"
+        - "/Users/jeppebondebakkensen/.cargo/bin"
+        - "/opt/homebrew/opt/dotnet/libexec"
+        - "/opt/homebrew/opt/rustup/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -67,7 +70,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
         - "/Library/TeX/texbin"
-        - "/Users/jeppebondebakkensen/.vscode/extensions/openai.chatgpt-26.601.21317-darwin-arm64/bin/macos-aarch64"
+        - "/Applications/Ghostty.app/Contents/MacOS"
   -
     kind: "message-v1"
     backtrace:
@@ -96,12 +99,12 @@ events:
       - "ninja"
       - "samu"
     candidate_directories:
-      - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2/"
       - "/Users/jeppebondebakkensen/.cargo/bin/"
       - "/opt/homebrew/opt/dotnet/libexec/"
       - "/opt/homebrew/opt/rustup/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
+      - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin/"
       - "/usr/local/bin/"
       - "/System/Cryptexes/App/usr/bin/"
       - "/usr/bin/"
@@ -113,11 +116,8 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
       - "/pkg/env/global/bin/"
       - "/Library/TeX/texbin/"
-      - "/Users/jeppebondebakkensen/.vscode/extensions/openai.chatgpt-26.601.21317-darwin-arm64/bin/macos-aarch64/"
+      - "/Applications/Ghostty.app/Contents/MacOS/"
     searched_directories:
-      - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2/ninja-build"
-      - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2/ninja"
-      - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2/samu"
       - "/Users/jeppebondebakkensen/.cargo/bin/ninja-build"
       - "/Users/jeppebondebakkensen/.cargo/bin/ninja"
       - "/Users/jeppebondebakkensen/.cargo/bin/samu"
@@ -131,12 +131,15 @@ events:
     found: "/opt/homebrew/bin/ninja"
     search_context:
       ENV{PATH}:
-        - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2"
         - "/Users/jeppebondebakkensen/.cargo/bin"
         - "/opt/homebrew/opt/dotnet/libexec"
         - "/opt/homebrew/opt/rustup/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
+        - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin"
+        - "/Users/jeppebondebakkensen/.cargo/bin"
+        - "/opt/homebrew/opt/dotnet/libexec"
+        - "/opt/homebrew/opt/rustup/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -148,7 +151,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
         - "/Library/TeX/texbin"
-        - "/Users/jeppebondebakkensen/.vscode/extensions/openai.chatgpt-26.601.21317-darwin-arm64/bin/macos-aarch64"
+        - "/Applications/Ghostty.app/Contents/MacOS"
   -
     kind: "find-v1"
     backtrace:
@@ -175,12 +178,12 @@ events:
       - "icx"
       - "clang++"
     candidate_directories:
-      - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2/"
       - "/Users/jeppebondebakkensen/.cargo/bin/"
       - "/opt/homebrew/opt/dotnet/libexec/"
       - "/opt/homebrew/opt/rustup/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
+      - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin/"
       - "/usr/local/bin/"
       - "/System/Cryptexes/App/usr/bin/"
       - "/usr/bin/"
@@ -192,25 +195,28 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
       - "/pkg/env/global/bin/"
       - "/Library/TeX/texbin/"
-      - "/Users/jeppebondebakkensen/.vscode/extensions/openai.chatgpt-26.601.21317-darwin-arm64/bin/macos-aarch64/"
+      - "/Applications/Ghostty.app/Contents/MacOS/"
     searched_directories:
-      - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2/c++"
       - "/Users/jeppebondebakkensen/.cargo/bin/c++"
       - "/opt/homebrew/opt/dotnet/libexec/c++"
       - "/opt/homebrew/opt/rustup/bin/c++"
       - "/opt/homebrew/bin/c++"
       - "/opt/homebrew/sbin/c++"
+      - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin/c++"
       - "/usr/local/bin/c++"
       - "/System/Cryptexes/App/usr/bin/c++"
     found: "/usr/bin/c++"
     search_context:
       ENV{PATH}:
-        - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2"
         - "/Users/jeppebondebakkensen/.cargo/bin"
         - "/opt/homebrew/opt/dotnet/libexec"
         - "/opt/homebrew/opt/rustup/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
+        - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin"
+        - "/Users/jeppebondebakkensen/.cargo/bin"
+        - "/opt/homebrew/opt/dotnet/libexec"
+        - "/opt/homebrew/opt/rustup/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -222,7 +228,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
         - "/Library/TeX/texbin"
-        - "/Users/jeppebondebakkensen/.vscode/extensions/openai.chatgpt-26.601.21317-darwin-arm64/bin/macos-aarch64"
+        - "/Applications/Ghostty.app/Contents/MacOS"
   -
     kind: "find-v1"
     backtrace:
@@ -250,12 +256,15 @@ events:
     found: "/opt/homebrew/share/cmake/Modules/CMakeCXXCompilerId.cpp.in"
     search_context:
       ENV{PATH}:
-        - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2"
         - "/Users/jeppebondebakkensen/.cargo/bin"
         - "/opt/homebrew/opt/dotnet/libexec"
         - "/opt/homebrew/opt/rustup/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
+        - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin"
+        - "/Users/jeppebondebakkensen/.cargo/bin"
+        - "/opt/homebrew/opt/dotnet/libexec"
+        - "/opt/homebrew/opt/rustup/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -267,7 +276,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
         - "/Library/TeX/texbin"
-        - "/Users/jeppebondebakkensen/.vscode/extensions/openai.chatgpt-26.601.21317-darwin-arm64/bin/macos-aarch64"
+        - "/Applications/Ghostty.app/Contents/MacOS"
   -
     kind: "message-v1"
     backtrace:
@@ -288,7 +297,7 @@ events:
       Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
       
       The CXX compiler identification is AppleClang, found in:
-        /Users/jeppebondebakkensen/Library/Mobile Documents/com~apple~CloudDocs/Mine mapper/Projekter/physics/build/debug/CMakeFiles/4.3.2/CompilerIdCXX/a.out
+        /Users/jeppebondebakkensen/Library/Mobile Documents/com~apple~CloudDocs/Mine mapper/Projekter/physics_simulation/build/debug/CMakeFiles/4.3.2/CompilerIdCXX/a.out
       
   -
     kind: "message-v1"
@@ -352,12 +361,12 @@ events:
       - "ar"
     candidate_directories:
       - "/usr/bin/"
-      - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2/"
       - "/Users/jeppebondebakkensen/.cargo/bin/"
       - "/opt/homebrew/opt/dotnet/libexec/"
       - "/opt/homebrew/opt/rustup/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
+      - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin/"
       - "/usr/local/bin/"
       - "/System/Cryptexes/App/usr/bin/"
       - "/bin/"
@@ -368,16 +377,19 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
       - "/pkg/env/global/bin/"
       - "/Library/TeX/texbin/"
-      - "/Users/jeppebondebakkensen/.vscode/extensions/openai.chatgpt-26.601.21317-darwin-arm64/bin/macos-aarch64/"
+      - "/Applications/Ghostty.app/Contents/MacOS/"
     found: "/usr/bin/ar"
     search_context:
       ENV{PATH}:
-        - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2"
         - "/Users/jeppebondebakkensen/.cargo/bin"
         - "/opt/homebrew/opt/dotnet/libexec"
         - "/opt/homebrew/opt/rustup/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
+        - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin"
+        - "/Users/jeppebondebakkensen/.cargo/bin"
+        - "/opt/homebrew/opt/dotnet/libexec"
+        - "/opt/homebrew/opt/rustup/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -389,7 +401,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
         - "/Library/TeX/texbin"
-        - "/Users/jeppebondebakkensen/.vscode/extensions/openai.chatgpt-26.601.21317-darwin-arm64/bin/macos-aarch64"
+        - "/Applications/Ghostty.app/Contents/MacOS"
   -
     kind: "find-v1"
     backtrace:
@@ -411,12 +423,12 @@ events:
       - "ranlib"
     candidate_directories:
       - "/usr/bin/"
-      - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2/"
       - "/Users/jeppebondebakkensen/.cargo/bin/"
       - "/opt/homebrew/opt/dotnet/libexec/"
       - "/opt/homebrew/opt/rustup/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
+      - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin/"
       - "/usr/local/bin/"
       - "/System/Cryptexes/App/usr/bin/"
       - "/bin/"
@@ -427,16 +439,19 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
       - "/pkg/env/global/bin/"
       - "/Library/TeX/texbin/"
-      - "/Users/jeppebondebakkensen/.vscode/extensions/openai.chatgpt-26.601.21317-darwin-arm64/bin/macos-aarch64/"
+      - "/Applications/Ghostty.app/Contents/MacOS/"
     found: "/usr/bin/ranlib"
     search_context:
       ENV{PATH}:
-        - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2"
         - "/Users/jeppebondebakkensen/.cargo/bin"
         - "/opt/homebrew/opt/dotnet/libexec"
         - "/opt/homebrew/opt/rustup/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
+        - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin"
+        - "/Users/jeppebondebakkensen/.cargo/bin"
+        - "/opt/homebrew/opt/dotnet/libexec"
+        - "/opt/homebrew/opt/rustup/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -448,7 +463,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
         - "/Library/TeX/texbin"
-        - "/Users/jeppebondebakkensen/.vscode/extensions/openai.chatgpt-26.601.21317-darwin-arm64/bin/macos-aarch64"
+        - "/Applications/Ghostty.app/Contents/MacOS"
   -
     kind: "find-v1"
     backtrace:
@@ -470,12 +485,12 @@ events:
       - "strip"
     candidate_directories:
       - "/usr/bin/"
-      - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2/"
       - "/Users/jeppebondebakkensen/.cargo/bin/"
       - "/opt/homebrew/opt/dotnet/libexec/"
       - "/opt/homebrew/opt/rustup/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
+      - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin/"
       - "/usr/local/bin/"
       - "/System/Cryptexes/App/usr/bin/"
       - "/bin/"
@@ -486,16 +501,19 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
       - "/pkg/env/global/bin/"
       - "/Library/TeX/texbin/"
-      - "/Users/jeppebondebakkensen/.vscode/extensions/openai.chatgpt-26.601.21317-darwin-arm64/bin/macos-aarch64/"
+      - "/Applications/Ghostty.app/Contents/MacOS/"
     found: "/usr/bin/strip"
     search_context:
       ENV{PATH}:
-        - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2"
         - "/Users/jeppebondebakkensen/.cargo/bin"
         - "/opt/homebrew/opt/dotnet/libexec"
         - "/opt/homebrew/opt/rustup/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
+        - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin"
+        - "/Users/jeppebondebakkensen/.cargo/bin"
+        - "/opt/homebrew/opt/dotnet/libexec"
+        - "/opt/homebrew/opt/rustup/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -507,7 +525,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
         - "/Library/TeX/texbin"
-        - "/Users/jeppebondebakkensen/.vscode/extensions/openai.chatgpt-26.601.21317-darwin-arm64/bin/macos-aarch64"
+        - "/Applications/Ghostty.app/Contents/MacOS"
   -
     kind: "find-v1"
     backtrace:
@@ -529,12 +547,12 @@ events:
       - "ld"
     candidate_directories:
       - "/usr/bin/"
-      - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2/"
       - "/Users/jeppebondebakkensen/.cargo/bin/"
       - "/opt/homebrew/opt/dotnet/libexec/"
       - "/opt/homebrew/opt/rustup/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
+      - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin/"
       - "/usr/local/bin/"
       - "/System/Cryptexes/App/usr/bin/"
       - "/bin/"
@@ -545,16 +563,19 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
       - "/pkg/env/global/bin/"
       - "/Library/TeX/texbin/"
-      - "/Users/jeppebondebakkensen/.vscode/extensions/openai.chatgpt-26.601.21317-darwin-arm64/bin/macos-aarch64/"
+      - "/Applications/Ghostty.app/Contents/MacOS/"
     found: "/usr/bin/ld"
     search_context:
       ENV{PATH}:
-        - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2"
         - "/Users/jeppebondebakkensen/.cargo/bin"
         - "/opt/homebrew/opt/dotnet/libexec"
         - "/opt/homebrew/opt/rustup/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
+        - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin"
+        - "/Users/jeppebondebakkensen/.cargo/bin"
+        - "/opt/homebrew/opt/dotnet/libexec"
+        - "/opt/homebrew/opt/rustup/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -566,7 +587,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
         - "/Library/TeX/texbin"
-        - "/Users/jeppebondebakkensen/.vscode/extensions/openai.chatgpt-26.601.21317-darwin-arm64/bin/macos-aarch64"
+        - "/Applications/Ghostty.app/Contents/MacOS"
   -
     kind: "find-v1"
     backtrace:
@@ -588,12 +609,12 @@ events:
       - "nm"
     candidate_directories:
       - "/usr/bin/"
-      - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2/"
       - "/Users/jeppebondebakkensen/.cargo/bin/"
       - "/opt/homebrew/opt/dotnet/libexec/"
       - "/opt/homebrew/opt/rustup/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
+      - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin/"
       - "/usr/local/bin/"
       - "/System/Cryptexes/App/usr/bin/"
       - "/bin/"
@@ -604,16 +625,19 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
       - "/pkg/env/global/bin/"
       - "/Library/TeX/texbin/"
-      - "/Users/jeppebondebakkensen/.vscode/extensions/openai.chatgpt-26.601.21317-darwin-arm64/bin/macos-aarch64/"
+      - "/Applications/Ghostty.app/Contents/MacOS/"
     found: "/usr/bin/nm"
     search_context:
       ENV{PATH}:
-        - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2"
         - "/Users/jeppebondebakkensen/.cargo/bin"
         - "/opt/homebrew/opt/dotnet/libexec"
         - "/opt/homebrew/opt/rustup/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
+        - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin"
+        - "/Users/jeppebondebakkensen/.cargo/bin"
+        - "/opt/homebrew/opt/dotnet/libexec"
+        - "/opt/homebrew/opt/rustup/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -625,7 +649,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
         - "/Library/TeX/texbin"
-        - "/Users/jeppebondebakkensen/.vscode/extensions/openai.chatgpt-26.601.21317-darwin-arm64/bin/macos-aarch64"
+        - "/Applications/Ghostty.app/Contents/MacOS"
   -
     kind: "find-v1"
     backtrace:
@@ -647,12 +671,12 @@ events:
       - "objdump"
     candidate_directories:
       - "/usr/bin/"
-      - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2/"
       - "/Users/jeppebondebakkensen/.cargo/bin/"
       - "/opt/homebrew/opt/dotnet/libexec/"
       - "/opt/homebrew/opt/rustup/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
+      - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin/"
       - "/usr/local/bin/"
       - "/System/Cryptexes/App/usr/bin/"
       - "/bin/"
@@ -663,16 +687,19 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
       - "/pkg/env/global/bin/"
       - "/Library/TeX/texbin/"
-      - "/Users/jeppebondebakkensen/.vscode/extensions/openai.chatgpt-26.601.21317-darwin-arm64/bin/macos-aarch64/"
+      - "/Applications/Ghostty.app/Contents/MacOS/"
     found: "/usr/bin/objdump"
     search_context:
       ENV{PATH}:
-        - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2"
         - "/Users/jeppebondebakkensen/.cargo/bin"
         - "/opt/homebrew/opt/dotnet/libexec"
         - "/opt/homebrew/opt/rustup/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
+        - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin"
+        - "/Users/jeppebondebakkensen/.cargo/bin"
+        - "/opt/homebrew/opt/dotnet/libexec"
+        - "/opt/homebrew/opt/rustup/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -684,7 +711,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
         - "/Library/TeX/texbin"
-        - "/Users/jeppebondebakkensen/.vscode/extensions/openai.chatgpt-26.601.21317-darwin-arm64/bin/macos-aarch64"
+        - "/Applications/Ghostty.app/Contents/MacOS"
   -
     kind: "find-v1"
     backtrace:
@@ -706,12 +733,12 @@ events:
       - "objcopy"
     candidate_directories:
       - "/usr/bin/"
-      - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2/"
       - "/Users/jeppebondebakkensen/.cargo/bin/"
       - "/opt/homebrew/opt/dotnet/libexec/"
       - "/opt/homebrew/opt/rustup/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
+      - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin/"
       - "/usr/local/bin/"
       - "/System/Cryptexes/App/usr/bin/"
       - "/bin/"
@@ -722,15 +749,15 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
       - "/pkg/env/global/bin/"
       - "/Library/TeX/texbin/"
-      - "/Users/jeppebondebakkensen/.vscode/extensions/openai.chatgpt-26.601.21317-darwin-arm64/bin/macos-aarch64/"
+      - "/Applications/Ghostty.app/Contents/MacOS/"
     searched_directories:
       - "/usr/bin/objcopy"
-      - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2/objcopy"
       - "/Users/jeppebondebakkensen/.cargo/bin/objcopy"
       - "/opt/homebrew/opt/dotnet/libexec/objcopy"
       - "/opt/homebrew/opt/rustup/bin/objcopy"
       - "/opt/homebrew/bin/objcopy"
       - "/opt/homebrew/sbin/objcopy"
+      - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin/objcopy"
       - "/usr/local/bin/objcopy"
       - "/System/Cryptexes/App/usr/bin/objcopy"
       - "/bin/objcopy"
@@ -741,16 +768,19 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/objcopy"
       - "/pkg/env/global/bin/objcopy"
       - "/Library/TeX/texbin/objcopy"
-      - "/Users/jeppebondebakkensen/.vscode/extensions/openai.chatgpt-26.601.21317-darwin-arm64/bin/macos-aarch64/objcopy"
+      - "/Applications/Ghostty.app/Contents/MacOS/objcopy"
     found: false
     search_context:
       ENV{PATH}:
-        - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2"
         - "/Users/jeppebondebakkensen/.cargo/bin"
         - "/opt/homebrew/opt/dotnet/libexec"
         - "/opt/homebrew/opt/rustup/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
+        - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin"
+        - "/Users/jeppebondebakkensen/.cargo/bin"
+        - "/opt/homebrew/opt/dotnet/libexec"
+        - "/opt/homebrew/opt/rustup/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -762,7 +792,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
         - "/Library/TeX/texbin"
-        - "/Users/jeppebondebakkensen/.vscode/extensions/openai.chatgpt-26.601.21317-darwin-arm64/bin/macos-aarch64"
+        - "/Applications/Ghostty.app/Contents/MacOS"
   -
     kind: "find-v1"
     backtrace:
@@ -784,12 +814,12 @@ events:
       - "readelf"
     candidate_directories:
       - "/usr/bin/"
-      - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2/"
       - "/Users/jeppebondebakkensen/.cargo/bin/"
       - "/opt/homebrew/opt/dotnet/libexec/"
       - "/opt/homebrew/opt/rustup/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
+      - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin/"
       - "/usr/local/bin/"
       - "/System/Cryptexes/App/usr/bin/"
       - "/bin/"
@@ -800,15 +830,15 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
       - "/pkg/env/global/bin/"
       - "/Library/TeX/texbin/"
-      - "/Users/jeppebondebakkensen/.vscode/extensions/openai.chatgpt-26.601.21317-darwin-arm64/bin/macos-aarch64/"
+      - "/Applications/Ghostty.app/Contents/MacOS/"
     searched_directories:
       - "/usr/bin/readelf"
-      - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2/readelf"
       - "/Users/jeppebondebakkensen/.cargo/bin/readelf"
       - "/opt/homebrew/opt/dotnet/libexec/readelf"
       - "/opt/homebrew/opt/rustup/bin/readelf"
       - "/opt/homebrew/bin/readelf"
       - "/opt/homebrew/sbin/readelf"
+      - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin/readelf"
       - "/usr/local/bin/readelf"
       - "/System/Cryptexes/App/usr/bin/readelf"
       - "/bin/readelf"
@@ -819,16 +849,19 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/readelf"
       - "/pkg/env/global/bin/readelf"
       - "/Library/TeX/texbin/readelf"
-      - "/Users/jeppebondebakkensen/.vscode/extensions/openai.chatgpt-26.601.21317-darwin-arm64/bin/macos-aarch64/readelf"
+      - "/Applications/Ghostty.app/Contents/MacOS/readelf"
     found: false
     search_context:
       ENV{PATH}:
-        - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2"
         - "/Users/jeppebondebakkensen/.cargo/bin"
         - "/opt/homebrew/opt/dotnet/libexec"
         - "/opt/homebrew/opt/rustup/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
+        - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin"
+        - "/Users/jeppebondebakkensen/.cargo/bin"
+        - "/opt/homebrew/opt/dotnet/libexec"
+        - "/opt/homebrew/opt/rustup/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -840,7 +873,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
         - "/Library/TeX/texbin"
-        - "/Users/jeppebondebakkensen/.vscode/extensions/openai.chatgpt-26.601.21317-darwin-arm64/bin/macos-aarch64"
+        - "/Applications/Ghostty.app/Contents/MacOS"
   -
     kind: "find-v1"
     backtrace:
@@ -862,12 +895,12 @@ events:
       - "dlltool"
     candidate_directories:
       - "/usr/bin/"
-      - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2/"
       - "/Users/jeppebondebakkensen/.cargo/bin/"
       - "/opt/homebrew/opt/dotnet/libexec/"
       - "/opt/homebrew/opt/rustup/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
+      - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin/"
       - "/usr/local/bin/"
       - "/System/Cryptexes/App/usr/bin/"
       - "/bin/"
@@ -878,15 +911,15 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
       - "/pkg/env/global/bin/"
       - "/Library/TeX/texbin/"
-      - "/Users/jeppebondebakkensen/.vscode/extensions/openai.chatgpt-26.601.21317-darwin-arm64/bin/macos-aarch64/"
+      - "/Applications/Ghostty.app/Contents/MacOS/"
     searched_directories:
       - "/usr/bin/dlltool"
-      - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2/dlltool"
       - "/Users/jeppebondebakkensen/.cargo/bin/dlltool"
       - "/opt/homebrew/opt/dotnet/libexec/dlltool"
       - "/opt/homebrew/opt/rustup/bin/dlltool"
       - "/opt/homebrew/bin/dlltool"
       - "/opt/homebrew/sbin/dlltool"
+      - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin/dlltool"
       - "/usr/local/bin/dlltool"
       - "/System/Cryptexes/App/usr/bin/dlltool"
       - "/bin/dlltool"
@@ -897,16 +930,19 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/dlltool"
       - "/pkg/env/global/bin/dlltool"
       - "/Library/TeX/texbin/dlltool"
-      - "/Users/jeppebondebakkensen/.vscode/extensions/openai.chatgpt-26.601.21317-darwin-arm64/bin/macos-aarch64/dlltool"
+      - "/Applications/Ghostty.app/Contents/MacOS/dlltool"
     found: false
     search_context:
       ENV{PATH}:
-        - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2"
         - "/Users/jeppebondebakkensen/.cargo/bin"
         - "/opt/homebrew/opt/dotnet/libexec"
         - "/opt/homebrew/opt/rustup/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
+        - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin"
+        - "/Users/jeppebondebakkensen/.cargo/bin"
+        - "/opt/homebrew/opt/dotnet/libexec"
+        - "/opt/homebrew/opt/rustup/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -918,7 +954,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
         - "/Library/TeX/texbin"
-        - "/Users/jeppebondebakkensen/.vscode/extensions/openai.chatgpt-26.601.21317-darwin-arm64/bin/macos-aarch64"
+        - "/Applications/Ghostty.app/Contents/MacOS"
   -
     kind: "find-v1"
     backtrace:
@@ -940,12 +976,12 @@ events:
       - "addr2line"
     candidate_directories:
       - "/usr/bin/"
-      - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2/"
       - "/Users/jeppebondebakkensen/.cargo/bin/"
       - "/opt/homebrew/opt/dotnet/libexec/"
       - "/opt/homebrew/opt/rustup/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
+      - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin/"
       - "/usr/local/bin/"
       - "/System/Cryptexes/App/usr/bin/"
       - "/bin/"
@@ -956,15 +992,15 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
       - "/pkg/env/global/bin/"
       - "/Library/TeX/texbin/"
-      - "/Users/jeppebondebakkensen/.vscode/extensions/openai.chatgpt-26.601.21317-darwin-arm64/bin/macos-aarch64/"
+      - "/Applications/Ghostty.app/Contents/MacOS/"
     searched_directories:
       - "/usr/bin/addr2line"
-      - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2/addr2line"
       - "/Users/jeppebondebakkensen/.cargo/bin/addr2line"
       - "/opt/homebrew/opt/dotnet/libexec/addr2line"
       - "/opt/homebrew/opt/rustup/bin/addr2line"
       - "/opt/homebrew/bin/addr2line"
       - "/opt/homebrew/sbin/addr2line"
+      - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin/addr2line"
       - "/usr/local/bin/addr2line"
       - "/System/Cryptexes/App/usr/bin/addr2line"
       - "/bin/addr2line"
@@ -975,16 +1011,19 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/addr2line"
       - "/pkg/env/global/bin/addr2line"
       - "/Library/TeX/texbin/addr2line"
-      - "/Users/jeppebondebakkensen/.vscode/extensions/openai.chatgpt-26.601.21317-darwin-arm64/bin/macos-aarch64/addr2line"
+      - "/Applications/Ghostty.app/Contents/MacOS/addr2line"
     found: false
     search_context:
       ENV{PATH}:
-        - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2"
         - "/Users/jeppebondebakkensen/.cargo/bin"
         - "/opt/homebrew/opt/dotnet/libexec"
         - "/opt/homebrew/opt/rustup/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
+        - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin"
+        - "/Users/jeppebondebakkensen/.cargo/bin"
+        - "/opt/homebrew/opt/dotnet/libexec"
+        - "/opt/homebrew/opt/rustup/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -996,7 +1035,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
         - "/Library/TeX/texbin"
-        - "/Users/jeppebondebakkensen/.vscode/extensions/openai.chatgpt-26.601.21317-darwin-arm64/bin/macos-aarch64"
+        - "/Applications/Ghostty.app/Contents/MacOS"
   -
     kind: "find-v1"
     backtrace:
@@ -1018,12 +1057,12 @@ events:
       - "tapi"
     candidate_directories:
       - "/usr/bin/"
-      - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2/"
       - "/Users/jeppebondebakkensen/.cargo/bin/"
       - "/opt/homebrew/opt/dotnet/libexec/"
       - "/opt/homebrew/opt/rustup/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
+      - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin/"
       - "/usr/local/bin/"
       - "/System/Cryptexes/App/usr/bin/"
       - "/bin/"
@@ -1034,15 +1073,15 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
       - "/pkg/env/global/bin/"
       - "/Library/TeX/texbin/"
-      - "/Users/jeppebondebakkensen/.vscode/extensions/openai.chatgpt-26.601.21317-darwin-arm64/bin/macos-aarch64/"
+      - "/Applications/Ghostty.app/Contents/MacOS/"
     searched_directories:
       - "/usr/bin/tapi"
-      - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2/tapi"
       - "/Users/jeppebondebakkensen/.cargo/bin/tapi"
       - "/opt/homebrew/opt/dotnet/libexec/tapi"
       - "/opt/homebrew/opt/rustup/bin/tapi"
       - "/opt/homebrew/bin/tapi"
       - "/opt/homebrew/sbin/tapi"
+      - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin/tapi"
       - "/usr/local/bin/tapi"
       - "/System/Cryptexes/App/usr/bin/tapi"
       - "/bin/tapi"
@@ -1053,16 +1092,19 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/tapi"
       - "/pkg/env/global/bin/tapi"
       - "/Library/TeX/texbin/tapi"
-      - "/Users/jeppebondebakkensen/.vscode/extensions/openai.chatgpt-26.601.21317-darwin-arm64/bin/macos-aarch64/tapi"
+      - "/Applications/Ghostty.app/Contents/MacOS/tapi"
     found: false
     search_context:
       ENV{PATH}:
-        - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2"
         - "/Users/jeppebondebakkensen/.cargo/bin"
         - "/opt/homebrew/opt/dotnet/libexec"
         - "/opt/homebrew/opt/rustup/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
+        - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin"
+        - "/Users/jeppebondebakkensen/.cargo/bin"
+        - "/opt/homebrew/opt/dotnet/libexec"
+        - "/opt/homebrew/opt/rustup/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -1074,7 +1116,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
         - "/Library/TeX/texbin"
-        - "/Users/jeppebondebakkensen/.vscode/extensions/openai.chatgpt-26.601.21317-darwin-arm64/bin/macos-aarch64"
+        - "/Applications/Ghostty.app/Contents/MacOS"
   -
     kind: "find-v1"
     backtrace:
@@ -1095,12 +1137,12 @@ events:
     names:
       - "install_name_tool"
     candidate_directories:
-      - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2/"
       - "/Users/jeppebondebakkensen/.cargo/bin/"
       - "/opt/homebrew/opt/dotnet/libexec/"
       - "/opt/homebrew/opt/rustup/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
+      - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin/"
       - "/usr/local/bin/"
       - "/System/Cryptexes/App/usr/bin/"
       - "/usr/bin/"
@@ -1112,25 +1154,28 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
       - "/pkg/env/global/bin/"
       - "/Library/TeX/texbin/"
-      - "/Users/jeppebondebakkensen/.vscode/extensions/openai.chatgpt-26.601.21317-darwin-arm64/bin/macos-aarch64/"
+      - "/Applications/Ghostty.app/Contents/MacOS/"
     searched_directories:
-      - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2/install_name_tool"
       - "/Users/jeppebondebakkensen/.cargo/bin/install_name_tool"
       - "/opt/homebrew/opt/dotnet/libexec/install_name_tool"
       - "/opt/homebrew/opt/rustup/bin/install_name_tool"
       - "/opt/homebrew/bin/install_name_tool"
       - "/opt/homebrew/sbin/install_name_tool"
+      - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin/install_name_tool"
       - "/usr/local/bin/install_name_tool"
       - "/System/Cryptexes/App/usr/bin/install_name_tool"
     found: "/usr/bin/install_name_tool"
     search_context:
       ENV{PATH}:
-        - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2"
         - "/Users/jeppebondebakkensen/.cargo/bin"
         - "/opt/homebrew/opt/dotnet/libexec"
         - "/opt/homebrew/opt/rustup/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
+        - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin"
+        - "/Users/jeppebondebakkensen/.cargo/bin"
+        - "/opt/homebrew/opt/dotnet/libexec"
+        - "/opt/homebrew/opt/rustup/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -1142,7 +1187,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
         - "/Library/TeX/texbin"
-        - "/Users/jeppebondebakkensen/.vscode/extensions/openai.chatgpt-26.601.21317-darwin-arm64/bin/macos-aarch64"
+        - "/Applications/Ghostty.app/Contents/MacOS"
       CMAKE_INSTALL_PREFIX: "/usr/local"
   -
     kind: "try_compile-v1"
@@ -1153,8 +1198,8 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "/Users/jeppebondebakkensen/Library/Mobile Documents/com~apple~CloudDocs/Mine mapper/Projekter/physics/build/debug/CMakeFiles/CMakeScratch/TryCompile-NNFj3Y"
-      binary: "/Users/jeppebondebakkensen/Library/Mobile Documents/com~apple~CloudDocs/Mine mapper/Projekter/physics/build/debug/CMakeFiles/CMakeScratch/TryCompile-NNFj3Y"
+      source: "/Users/jeppebondebakkensen/Library/Mobile Documents/com~apple~CloudDocs/Mine mapper/Projekter/physics_simulation/build/debug/CMakeFiles/CMakeScratch/TryCompile-44YWru"
+      binary: "/Users/jeppebondebakkensen/Library/Mobile Documents/com~apple~CloudDocs/Mine mapper/Projekter/physics_simulation/build/debug/CMakeFiles/CMakeScratch/TryCompile-44YWru"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -1168,17 +1213,17 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: '/Users/jeppebondebakkensen/Library/Mobile Documents/com~apple~CloudDocs/Mine mapper/Projekter/physics/build/debug/CMakeFiles/CMakeScratch/TryCompile-NNFj3Y'
+        Change Dir: '/Users/jeppebondebakkensen/Library/Mobile Documents/com~apple~CloudDocs/Mine mapper/Projekter/physics_simulation/build/debug/CMakeFiles/CMakeScratch/TryCompile-44YWru'
         
-        Run Build Command(s): /opt/homebrew/bin/ninja -v cmTC_499e5
-        [1/2] /usr/bin/c++   -arch arm64   -v -Wl,-v -MD -MT CMakeFiles/cmTC_499e5.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_499e5.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_499e5.dir/CMakeCXXCompilerABI.cpp.o -c /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp
+        Run Build Command(s): /opt/homebrew/bin/ninja -v cmTC_304d1
+        [1/2] /usr/bin/c++   -arch arm64   -v -Wl,-v -MD -MT CMakeFiles/cmTC_304d1.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_304d1.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_304d1.dir/CMakeCXXCompilerABI.cpp.o -c /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp
         Apple clang version 17.0.0 (clang-1700.6.3.2)
         Target: arm64-apple-darwin25.5.0
         Thread model: posix
         InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin
         clang++: warning: -Wl,-v: 'linker' input unused [-Wunused-command-line-argument]
         ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/../include/c++/v1"
-         "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang" -cc1 -triple arm64-apple-macosx26.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -target-sdk-version=26.2 -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -target-cpu apple-m1 -target-feature +zcm -target-feature +zcz -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb "-fdebug-compilation-dir=/Users/jeppebondebakkensen/Library/Mobile Documents/com~apple~CloudDocs/Mine mapper/Projekter/physics/build/debug/CMakeFiles/CMakeScratch/TryCompile-NNFj3Y" -target-linker-version 1230.1 -v "-fcoverage-compilation-dir=/Users/jeppebondebakkensen/Library/Mobile Documents/com~apple~CloudDocs/Mine mapper/Projekter/physics/build/debug/CMakeFiles/CMakeScratch/TryCompile-NNFj3Y" -resource-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17 -dependency-file CMakeFiles/cmTC_499e5.dir/CMakeCXXCompilerABI.cpp.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_499e5.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1 -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/SubFrameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Library/Frameworks -Wno-reorder-init-list -Wno-implicit-int-float-conversion -Wno-c99-designator -Wno-final-dtor-non-final-class -Wno-extra-semi-stmt -Wno-misleading-indentation -Wno-quoted-include-in-framework-header -Wno-implicit-fallthrough -Wno-enum-enum-conversion -Wno-enum-float-conversion -Wno-elaborated-enum-base -fdeprecated-macro -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fno-cxx-modules -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_499e5.dir/CMakeCXXCompilerABI.cpp.o -x c++ /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp
+         "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang" -cc1 -triple arm64-apple-macosx26.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -target-sdk-version=26.2 -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -target-cpu apple-m1 -target-feature +zcm -target-feature +zcz -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb "-fdebug-compilation-dir=/Users/jeppebondebakkensen/Library/Mobile Documents/com~apple~CloudDocs/Mine mapper/Projekter/physics_simulation/build/debug/CMakeFiles/CMakeScratch/TryCompile-44YWru" -target-linker-version 1230.1 -v "-fcoverage-compilation-dir=/Users/jeppebondebakkensen/Library/Mobile Documents/com~apple~CloudDocs/Mine mapper/Projekter/physics_simulation/build/debug/CMakeFiles/CMakeScratch/TryCompile-44YWru" -resource-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17 -dependency-file CMakeFiles/cmTC_304d1.dir/CMakeCXXCompilerABI.cpp.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_304d1.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1 -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/SubFrameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Library/Frameworks -Wno-reorder-init-list -Wno-implicit-int-float-conversion -Wno-c99-designator -Wno-final-dtor-non-final-class -Wno-extra-semi-stmt -Wno-misleading-indentation -Wno-quoted-include-in-framework-header -Wno-implicit-fallthrough -Wno-enum-enum-conversion -Wno-enum-float-conversion -Wno-elaborated-enum-base -fdeprecated-macro -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fno-cxx-modules -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_304d1.dir/CMakeCXXCompilerABI.cpp.o -x c++ /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp
         clang -cc1 version 17.0.0 (clang-1700.6.3.2) default target arm64-apple-darwin25.5.0
         ignoring nonexistent directory "/usr/local/include"
         ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include"
@@ -1192,12 +1237,12 @@ events:
          /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks (framework directory)
          /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/SubFrameworks (framework directory)
         End of search list.
-        [2/2] : && /usr/bin/c++ -arch arm64 -v -Wl,-v CMakeFiles/cmTC_499e5.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_499e5   && :
+        [2/2] : && /usr/bin/c++ -arch arm64 -v -Wl,-v CMakeFiles/cmTC_304d1.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_304d1   && :
         Apple clang version 17.0.0 (clang-1700.6.3.2)
         Target: arm64-apple-darwin25.5.0
         Thread model: posix
         InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin
-         "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" -demangle -lto_library /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 26.0.0 26.2 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_499e5 -L/usr/local/lib -v CMakeFiles/cmTC_499e5.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a
+         "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" -demangle -lto_library /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 26.0.0 26.2 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_304d1 -L/usr/local/lib -v CMakeFiles/cmTC_304d1.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a
         @(#)PROGRAM:ld PROJECT:ld-1230.1
         BUILD 06:36:05 Dec  2 2025
         configured to support archs: armv6 armv7 armv7s arm64 arm64e arm64_32 i386 x86_64 x86_64h armv6m armv7k armv7m armv7em armv8m.main armv8.1m.main
@@ -1252,17 +1297,17 @@ events:
       Parsed CXX implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
-        ignore line: [Change Dir: '/Users/jeppebondebakkensen/Library/Mobile Documents/com~apple~CloudDocs/Mine mapper/Projekter/physics/build/debug/CMakeFiles/CMakeScratch/TryCompile-NNFj3Y']
+        ignore line: [Change Dir: '/Users/jeppebondebakkensen/Library/Mobile Documents/com~apple~CloudDocs/Mine mapper/Projekter/physics_simulation/build/debug/CMakeFiles/CMakeScratch/TryCompile-44YWru']
         ignore line: []
-        ignore line: [Run Build Command(s): /opt/homebrew/bin/ninja -v cmTC_499e5]
-        ignore line: [[1/2] /usr/bin/c++   -arch arm64   -v -Wl -v -MD -MT CMakeFiles/cmTC_499e5.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_499e5.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_499e5.dir/CMakeCXXCompilerABI.cpp.o -c /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Run Build Command(s): /opt/homebrew/bin/ninja -v cmTC_304d1]
+        ignore line: [[1/2] /usr/bin/c++   -arch arm64   -v -Wl -v -MD -MT CMakeFiles/cmTC_304d1.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_304d1.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_304d1.dir/CMakeCXXCompilerABI.cpp.o -c /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
         ignore line: [Apple clang version 17.0.0 (clang-1700.6.3.2)]
         ignore line: [Target: arm64-apple-darwin25.5.0]
         ignore line: [Thread model: posix]
         ignore line: [InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin]
         ignore line: [clang++: warning: -Wl -v: 'linker' input unused [-Wunused-command-line-argument]]
         ignore line: [ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/../include/c++/v1"]
-        ignore line: [ "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang" -cc1 -triple arm64-apple-macosx26.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -target-sdk-version=26.2 -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -target-cpu apple-m1 -target-feature +zcm -target-feature +zcz -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb "-fdebug-compilation-dir=/Users/jeppebondebakkensen/Library/Mobile Documents/com~apple~CloudDocs/Mine mapper/Projekter/physics/build/debug/CMakeFiles/CMakeScratch/TryCompile-NNFj3Y" -target-linker-version 1230.1 -v "-fcoverage-compilation-dir=/Users/jeppebondebakkensen/Library/Mobile Documents/com~apple~CloudDocs/Mine mapper/Projekter/physics/build/debug/CMakeFiles/CMakeScratch/TryCompile-NNFj3Y" -resource-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17 -dependency-file CMakeFiles/cmTC_499e5.dir/CMakeCXXCompilerABI.cpp.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_499e5.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1 -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/SubFrameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Library/Frameworks -Wno-reorder-init-list -Wno-implicit-int-float-conversion -Wno-c99-designator -Wno-final-dtor-non-final-class -Wno-extra-semi-stmt -Wno-misleading-indentation -Wno-quoted-include-in-framework-header -Wno-implicit-fallthrough -Wno-enum-enum-conversion -Wno-enum-float-conversion -Wno-elaborated-enum-base -fdeprecated-macro -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fno-cxx-modules -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_499e5.dir/CMakeCXXCompilerABI.cpp.o -x c++ /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [ "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang" -cc1 -triple arm64-apple-macosx26.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -target-sdk-version=26.2 -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -target-cpu apple-m1 -target-feature +zcm -target-feature +zcz -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb "-fdebug-compilation-dir=/Users/jeppebondebakkensen/Library/Mobile Documents/com~apple~CloudDocs/Mine mapper/Projekter/physics_simulation/build/debug/CMakeFiles/CMakeScratch/TryCompile-44YWru" -target-linker-version 1230.1 -v "-fcoverage-compilation-dir=/Users/jeppebondebakkensen/Library/Mobile Documents/com~apple~CloudDocs/Mine mapper/Projekter/physics_simulation/build/debug/CMakeFiles/CMakeScratch/TryCompile-44YWru" -resource-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17 -dependency-file CMakeFiles/cmTC_304d1.dir/CMakeCXXCompilerABI.cpp.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_304d1.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1 -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/SubFrameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Library/Frameworks -Wno-reorder-init-list -Wno-implicit-int-float-conversion -Wno-c99-designator -Wno-final-dtor-non-final-class -Wno-extra-semi-stmt -Wno-misleading-indentation -Wno-quoted-include-in-framework-header -Wno-implicit-fallthrough -Wno-enum-enum-conversion -Wno-enum-float-conversion -Wno-elaborated-enum-base -fdeprecated-macro -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fno-cxx-modules -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_304d1.dir/CMakeCXXCompilerABI.cpp.o -x c++ /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
         ignore line: [clang -cc1 version 17.0.0 (clang-1700.6.3.2) default target arm64-apple-darwin25.5.0]
         ignore line: [ignoring nonexistent directory "/usr/local/include"]
         ignore line: [ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include"]
@@ -1276,12 +1321,12 @@ events:
         ignore line: [ /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks (framework directory)]
         ignore line: [ /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/SubFrameworks (framework directory)]
         ignore line: [End of search list.]
-        ignore line: [[2/2] : && /usr/bin/c++ -arch arm64 -v -Wl -v CMakeFiles/cmTC_499e5.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_499e5   && :]
+        ignore line: [[2/2] : && /usr/bin/c++ -arch arm64 -v -Wl -v CMakeFiles/cmTC_304d1.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_304d1   && :]
         ignore line: [Apple clang version 17.0.0 (clang-1700.6.3.2)]
         ignore line: [Target: arm64-apple-darwin25.5.0]
         ignore line: [Thread model: posix]
         ignore line: [InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin]
-        link line: [ "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" -demangle -lto_library /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 26.0.0 26.2 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_499e5 -L/usr/local/lib -v CMakeFiles/cmTC_499e5.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a]
+        link line: [ "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" -demangle -lto_library /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 26.0.0 26.2 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_304d1 -L/usr/local/lib -v CMakeFiles/cmTC_304d1.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a]
           arg [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld] ==> ignore
           arg [-demangle] ==> ignore
           arg [-lto_library] ==> ignore, skip following value
@@ -1298,10 +1343,10 @@ events:
           arg [-mllvm] ==> ignore
           arg [-enable-linkonceodr-outlining] ==> ignore
           arg [-o] ==> ignore
-          arg [cmTC_499e5] ==> ignore
+          arg [cmTC_304d1] ==> ignore
           arg [-L/usr/local/lib] ==> dir [/usr/local/lib]
           arg [-v] ==> ignore
-          arg [CMakeFiles/cmTC_499e5.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [CMakeFiles/cmTC_304d1.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
           arg [-lc++] ==> lib [c++]
           arg [-lSystem] ==> lib [System]
           arg [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a] ==> lib [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a]
@@ -1340,7 +1385,7 @@ events:
     backtrace:
       - "/opt/homebrew/share/cmake/Modules/FindPkgConfig.cmake:517 (find_program)"
       - "/opt/homebrew/lib/cmake/raylib/raylib-config.cmake:17 (find_package)"
-      - "CMakeLists.txt:19 (find_package)"
+      - "CMakeLists.txt:14 (find_package)"
     mode: "program"
     variable: "PKG_CONFIG_EXECUTABLE"
     description: "pkg-config executable"
@@ -1356,12 +1401,12 @@ events:
       - "pkg-config"
       - "pkgconf"
     candidate_directories:
-      - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2/"
       - "/Users/jeppebondebakkensen/.cargo/bin/"
       - "/opt/homebrew/opt/dotnet/libexec/"
       - "/opt/homebrew/opt/rustup/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
+      - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin/"
       - "/usr/local/bin/"
       - "/System/Cryptexes/App/usr/bin/"
       - "/usr/bin/"
@@ -1373,7 +1418,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
       - "/pkg/env/global/bin/"
       - "/Library/TeX/texbin/"
-      - "/Users/jeppebondebakkensen/.vscode/extensions/openai.chatgpt-26.601.21317-darwin-arm64/bin/macos-aarch64/"
+      - "/Applications/Ghostty.app/Contents/MacOS/"
       - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/bin/"
       - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/sbin/"
       - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/"
@@ -1408,8 +1453,6 @@ events:
       - "/Applications/Xcode.app/Contents/Applications/"
       - "/Applications/Xcode.app/Contents/Developer/Applications/"
     searched_directories:
-      - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2/pkg-config"
-      - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2/pkgconf"
       - "/Users/jeppebondebakkensen/.cargo/bin/pkg-config"
       - "/Users/jeppebondebakkensen/.cargo/bin/pkgconf"
       - "/opt/homebrew/opt/dotnet/libexec/pkg-config"
@@ -1419,12 +1462,15 @@ events:
     found: "/opt/homebrew/bin/pkg-config"
     search_context:
       ENV{PATH}:
-        - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2"
         - "/Users/jeppebondebakkensen/.cargo/bin"
         - "/opt/homebrew/opt/dotnet/libexec"
         - "/opt/homebrew/opt/rustup/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
+        - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin"
+        - "/Users/jeppebondebakkensen/.cargo/bin"
+        - "/opt/homebrew/opt/dotnet/libexec"
+        - "/opt/homebrew/opt/rustup/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -1436,7 +1482,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
         - "/Library/TeX/texbin"
-        - "/Users/jeppebondebakkensen/.vscode/extensions/openai.chatgpt-26.601.21317-darwin-arm64/bin/macos-aarch64"
+        - "/Applications/Ghostty.app/Contents/MacOS"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr"
@@ -1464,7 +1510,7 @@ events:
       - "/opt/homebrew/share/cmake/Modules/FindPkgConfig.cmake:1149 (_pkg_recalculate)"
       - "/opt/homebrew/share/cmake/Modules/FindPkgConfig.cmake:1166 (_pkg_check_modules_internal)"
       - "/opt/homebrew/lib/cmake/raylib/raylib-config.cmake:18 (pkg_check_modules)"
-      - "CMakeLists.txt:19 (find_package)"
+      - "CMakeLists.txt:14 (find_package)"
     mode: "library"
     variable: "pkgcfg_lib_PC_RAYLIB_raylib"
     description: "Path to a library."
@@ -1483,12 +1529,15 @@ events:
     found: "/opt/homebrew/Cellar/raylib/5.5/lib/libraylib.dylib"
     search_context:
       ENV{PATH}:
-        - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2"
         - "/Users/jeppebondebakkensen/.cargo/bin"
         - "/opt/homebrew/opt/dotnet/libexec"
         - "/opt/homebrew/opt/rustup/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
+        - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin"
+        - "/Users/jeppebondebakkensen/.cargo/bin"
+        - "/opt/homebrew/opt/dotnet/libexec"
+        - "/opt/homebrew/opt/rustup/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -1500,7 +1549,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
         - "/Library/TeX/texbin"
-        - "/Users/jeppebondebakkensen/.vscode/extensions/openai.chatgpt-26.601.21317-darwin-arm64/bin/macos-aarch64"
+        - "/Applications/Ghostty.app/Contents/MacOS"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr"
@@ -1531,7 +1580,7 @@ events:
     kind: "find-v1"
     backtrace:
       - "/opt/homebrew/lib/cmake/raylib/raylib-config.cmake:26 (find_path)"
-      - "CMakeLists.txt:19 (find_package)"
+      - "CMakeLists.txt:14 (find_package)"
     mode: "path"
     variable: "raylib_INCLUDE_DIR"
     description: "Path to a file."
@@ -1547,12 +1596,12 @@ events:
       - "raylib.h"
     candidate_directories:
       - "/opt/homebrew/Cellar/raylib/5.5/include/"
-      - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2/"
       - "/Users/jeppebondebakkensen/.cargo/bin/"
       - "/opt/homebrew/opt/dotnet/libexec/"
       - "/opt/homebrew/opt/rustup/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
+      - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin/"
       - "/usr/local/bin/"
       - "/System/Cryptexes/App/usr/bin/"
       - "/usr/bin/"
@@ -1564,7 +1613,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
       - "/pkg/env/global/bin/"
       - "/Library/TeX/texbin/"
-      - "/Users/jeppebondebakkensen/.vscode/extensions/openai.chatgpt-26.601.21317-darwin-arm64/bin/macos-aarch64/"
+      - "/Applications/Ghostty.app/Contents/MacOS/"
       - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/"
       - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/"
       - "/opt/homebrew/include/"
@@ -1597,12 +1646,15 @@ events:
     found: "/opt/homebrew/Cellar/raylib/5.5/include/"
     search_context:
       ENV{PATH}:
-        - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2"
         - "/Users/jeppebondebakkensen/.cargo/bin"
         - "/opt/homebrew/opt/dotnet/libexec"
         - "/opt/homebrew/opt/rustup/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
+        - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin"
+        - "/Users/jeppebondebakkensen/.cargo/bin"
+        - "/opt/homebrew/opt/dotnet/libexec"
+        - "/opt/homebrew/opt/rustup/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -1614,7 +1666,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
         - "/Library/TeX/texbin"
-        - "/Users/jeppebondebakkensen/.vscode/extensions/openai.chatgpt-26.601.21317-darwin-arm64/bin/macos-aarch64"
+        - "/Applications/Ghostty.app/Contents/MacOS"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr"
@@ -1645,7 +1697,7 @@ events:
     kind: "find-v1"
     backtrace:
       - "/opt/homebrew/lib/cmake/raylib/raylib-config.cmake:37 (find_library)"
-      - "CMakeLists.txt:19 (find_package)"
+      - "CMakeLists.txt:14 (find_package)"
     mode: "library"
     variable: "raylib_LIBRARY"
     description: "Path to a library."
@@ -1661,11 +1713,11 @@ events:
       - "raylib"
     candidate_directories:
       - "/opt/homebrew/Cellar/raylib/5.5/lib/"
-      - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2/"
       - "/opt/homebrew/opt/dotnet/libexec/"
       - "/opt/homebrew/opt/rustup/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
+      - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin/"
       - "/usr/local/bin/"
       - "/System/Cryptexes/App/usr/bin/"
       - "/usr/bin/"
@@ -1673,7 +1725,7 @@ events:
       - "/usr/sbin/"
       - "/sbin/"
       - "/Library/TeX/texbin/"
-      - "/Users/jeppebondebakkensen/.vscode/extensions/openai.chatgpt-26.601.21317-darwin-arm64/bin/macos-aarch64/"
+      - "/Applications/Ghostty.app/Contents/MacOS/"
       - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/lib/"
       - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/"
       - "/opt/homebrew/lib/"
@@ -1690,12 +1742,15 @@ events:
     found: "/opt/homebrew/Cellar/raylib/5.5/lib/libraylib.dylib"
     search_context:
       ENV{PATH}:
-        - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2"
         - "/Users/jeppebondebakkensen/.cargo/bin"
         - "/opt/homebrew/opt/dotnet/libexec"
         - "/opt/homebrew/opt/rustup/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
+        - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin"
+        - "/Users/jeppebondebakkensen/.cargo/bin"
+        - "/opt/homebrew/opt/dotnet/libexec"
+        - "/opt/homebrew/opt/rustup/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -1707,7 +1762,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
         - "/Library/TeX/texbin"
-        - "/Users/jeppebondebakkensen/.vscode/extensions/openai.chatgpt-26.601.21317-darwin-arm64/bin/macos-aarch64"
+        - "/Applications/Ghostty.app/Contents/MacOS"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr"
@@ -1737,7 +1792,7 @@ events:
   -
     kind: "find_package-v1"
     backtrace:
-      - "CMakeLists.txt:19 (find_package)"
+      - "CMakeLists.txt:14 (find_package)"
     name: "raylib"
     configs:
       -
@@ -1773,43 +1828,23 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "/Users/jeppebondebakkensen/Library/Mobile Documents/com~apple~CloudDocs/Mine mapper/Projekter/physics/build/debug/CMakeFiles/pkgRedirects/raylibConfig.cmake"
+        path: "/Users/jeppebondebakkensen/Library/Mobile Documents/com~apple~CloudDocs/Mine mapper/Projekter/physics_simulation/build/debug/CMakeFiles/pkgRedirects/raylibConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/jeppebondebakkensen/Library/Mobile Documents/com~apple~CloudDocs/Mine mapper/Projekter/physics/build/debug/CMakeFiles/pkgRedirects/raylib-config.cmake"
+        path: "/Users/jeppebondebakkensen/Library/Mobile Documents/com~apple~CloudDocs/Mine mapper/Projekter/physics_simulation/build/debug/CMakeFiles/pkgRedirects/raylib-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/jeppebondebakkensen/Library/Mobile Documents/com~apple~CloudDocs/Mine mapper/Projekter/physics/build/debug/CMakeFiles/pkgRedirects/lib64/cps/raylib.cps"
+        path: "/Users/jeppebondebakkensen/Library/Mobile Documents/com~apple~CloudDocs/Mine mapper/Projekter/physics_simulation/build/debug/CMakeFiles/pkgRedirects/lib64/cps/raylib.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/jeppebondebakkensen/Library/Mobile Documents/com~apple~CloudDocs/Mine mapper/Projekter/physics/build/debug/CMakeFiles/pkgRedirects/lib/cps/raylib.cps"
+        path: "/Users/jeppebondebakkensen/Library/Mobile Documents/com~apple~CloudDocs/Mine mapper/Projekter/physics_simulation/build/debug/CMakeFiles/pkgRedirects/lib/cps/raylib.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/jeppebondebakkensen/Library/Mobile Documents/com~apple~CloudDocs/Mine mapper/Projekter/physics/build/debug/CMakeFiles/pkgRedirects/share/cps/raylib.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2/raylibConfig.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2/raylib-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2/lib64/cps/raylib.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2/lib/cps/raylib.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2/share/cps/raylib.cps"
+        path: "/Users/jeppebondebakkensen/Library/Mobile Documents/com~apple~CloudDocs/Mine mapper/Projekter/physics_simulation/build/debug/CMakeFiles/pkgRedirects/share/cps/raylib.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -1902,12 +1937,15 @@ events:
       version: "5.5.0"
     search_context:
       ENV{PATH}:
-        - "/Users/jeppebondebakkensen/.codex/tmp/arg0/codex-arg0LirPO2"
         - "/Users/jeppebondebakkensen/.cargo/bin"
         - "/opt/homebrew/opt/dotnet/libexec"
         - "/opt/homebrew/opt/rustup/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
+        - "/Users/jeppebondebakkensen/.local/share/nvim/mason/bin"
+        - "/Users/jeppebondebakkensen/.cargo/bin"
+        - "/opt/homebrew/opt/dotnet/libexec"
+        - "/opt/homebrew/opt/rustup/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -1919,7 +1957,7 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
         - "/Library/TeX/texbin"
-        - "/Users/jeppebondebakkensen/.vscode/extensions/openai.chatgpt-26.601.21317-darwin-arm64/bin/macos-aarch64"
+        - "/Applications/Ghostty.app/Contents/MacOS"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr"
